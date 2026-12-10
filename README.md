@@ -1,5 +1,6 @@
 # CDISC Dataset-JSON & SAS V5 `.xpt` Inspector
 
+**Install:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=alcovra.cdisc-xpt-lint) &middot; [Open VSX / Positron](https://open-vsx.org/extension/alcovra/cdisc-xpt-lint) &middot; `code --install-extension alcovra.cdisc-xpt-lint`
 **Technical Paper DOI:** [10.5281/zenodo.25051431](https://doi.org/10.5281/zenodo.25051431) (`CC BY 4.0`)
 
 Zero-dependency **VS Code** & **Posit Positron** extension to open binary **SAS V5 `.xpt`** transport files natively (including IBM mainframe float64 decoding), inspect **CDISC Dataset-JSON v1.0 / v1.1** clinical datasets, and flag **FDA submission limits** directly in your editor.
@@ -31,6 +32,8 @@ Powered by the open-source MIT [`cdisc-xpt-lint`](https://www.npmjs.com/package/
 
 ## Companion Tools (`$0.00` Open Source / Free Browser Utilities)
 
+- **VS Code Marketplace (Verified Publisher `alcovra`):** https://marketplace.visualstudio.com/items?itemName=alcovra.cdisc-xpt-lint
+- **Open VSX Registry (Positron / VSCodium):** https://open-vsx.org/extension/alcovra/cdisc-xpt-lint
 - **Zero-Upload Browser Inspector:** https://www.alcovra.com/tools/dataset-inspector
 - **SAS V5 `.xpt` Limit Linter:** https://www.alcovra.com/tools/xpt-compliance-linter
 - **CLI / CI Package (`npx cdisc-xpt-lint`):** https://www.npmjs.com/package/cdisc-xpt-lint
