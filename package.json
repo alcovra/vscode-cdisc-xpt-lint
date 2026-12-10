@@ -1,0 +1,109 @@
+{
+  "name": "cdisc-xpt-lint",
+  "displayName": "CDISC Dataset-JSON & SAS V5 .xpt Inspector",
+  "description": "Inspect binary SAS V5 .xpt transport files and CDISC Dataset-JSON v1.0/v1.1 inside VS Code & Positron, and catch 8-byte, 40-byte, and 200-byte FDA submission violations before eCTD packaging.",
+  "version": "1.0.0",
+  "publisher": "alcovra",
+  "license": "MIT",
+  "author": {
+    "name": "Alcovra Clinical",
+    "email": "hello@alcovra.com",
+    "url": "https://www.alcovra.com"
+  },
+  "homepage": "https://www.alcovra.com/tools/xpt-compliance-linter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alcovra/vscode-cdisc-xpt-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alcovra/vscode-cdisc-xpt-lint/issues"
+  },
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "categories": [
+    "Data Science",
+    "Linters",
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "cdisc",
+    "sdtm",
+    "adam",
+    "dataset-json",
+    "sas",
+    "xpt",
+    "xport",
+    "clinical-trials",
+    "fda",
+    "positron",
+    "ectd"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onLanguage:json",
+    "onCustomEditor:alcovraXpt.viewer",
+    "onCommand:alcovraXpt.inspectActiveFile",
+    "onCommand:alcovraXpt.createSyntheticXpt",
+    "onCommand:alcovraXpt.openBrowserTool"
+  ],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "alcovraXpt.viewer",
+        "displayName": "SAS V5 .xpt Clinical Inspector",
+        "selector": [
+          {
+            "filenamePattern": "*.xpt"
+          },
+          {
+            "filenamePattern": "*.XPT"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "alcovraXpt.inspectActiveFile",
+        "title": "Inspect & Lint Dataset-JSON / .xpt File",
+        "category": "CDISC XPT Lint"
+      },
+      {
+        "command": "alcovraXpt.createSyntheticXpt",
+        "title": "Generate Synthetic Sample .xpt (LB)",
+        "category": "CDISC XPT Lint"
+      },
+      {
+        "command": "alcovraXpt.openBrowserTool",
+        "title": "Open Zero-Upload Browser Linter",
+        "category": "CDISC XPT Lint"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "when": "resourceExtname == .xpt || resourceExtname == .XPT || resourceExtname == .json",
+          "command": "alcovraXpt.inspectActiveFile",
+          "group": "navigation"
+        }
+      ],
+      "editor/title/context": [
+        {
+          "when": "resourceLangId == json",
+          "command": "alcovraXpt.inspectActiveFile",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/parser.test.js"
+  }
+}
