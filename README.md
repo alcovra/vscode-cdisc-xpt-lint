@@ -1,5 +1,7 @@
 # CDISC Dataset-JSON & SAS V5 `.xpt` Inspector
 
+**Technical Paper DOI:** [10.5281/zenodo.25051431](https://doi.org/10.5281/zenodo.25051431) (`CC BY 4.0`)
+
 Zero-dependency **VS Code** & **Posit Positron** extension to open binary **SAS V5 `.xpt`** transport files natively (including IBM mainframe float64 decoding), inspect **CDISC Dataset-JSON v1.0 / v1.1** clinical datasets, and flag **FDA submission limits** directly in your editor.
 
 Powered by the open-source MIT [`cdisc-xpt-lint`](https://www.npmjs.com/package/cdisc-xpt-lint) engine built by **[Alcovra Clinical](https://www.alcovra.com/)**. Zero network calls, zero file uploads—everything runs locally on your workstation.
@@ -33,6 +35,7 @@ Powered by the open-source MIT [`cdisc-xpt-lint`](https://www.npmjs.com/package/
 - **SAS V5 `.xpt` Limit Linter:** https://www.alcovra.com/tools/xpt-compliance-linter
 - **CLI / CI Package (`npx cdisc-xpt-lint`):** https://www.npmjs.com/package/cdisc-xpt-lint
 - **CDISC SDTM Domain Guides (`DM`, `AE`, `LB`, `VS`, ...):** https://www.alcovra.com/standards
+- **Zenodo Technical Specification (`10.5281/zenodo.25051431`):** https://doi.org/10.5281/zenodo.25051431
 
 ---
 
