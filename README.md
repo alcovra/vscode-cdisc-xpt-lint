@@ -42,4 +42,4 @@ Powered by the open-source MIT [`cdisc-xpt-lint`](https://www.npmjs.com/package/
 
 ---
 
-Built by **Alcovra Clinical** · Self-Hosted No-Code EDC & Mid-Study Amendment Dry-Runs · `hello@alcovra.com`
+Built by **Alcovra Clinical** · Self-Hosted 21 CFR Part 11 EDC & Clinical Trial eCRF Software & Mid-Study Amendment Dry-Runs · `hello@alcovra.com`
